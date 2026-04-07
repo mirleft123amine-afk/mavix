@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Mavix",
+  "description": "High-performance universal media downloader. Parse URLs and extract high-quality video and audio metadata.",
+  "requestFramePermissions": []
+}
